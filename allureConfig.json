@@ -1,0 +1,7 @@
+{
+  "directory": "allure-results",
+  "links": [
+    "issue:{}/browse/{}",
+    "tms:{}/tests/{}"
+  ]
+}
